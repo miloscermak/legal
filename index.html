@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generativní AI v právní praxi | Průvodce workshopem</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Password Protection Overlay -->
+    <div id="password-overlay" class="password-overlay">
+        <div class="password-modal">
+            <div class="password-icon">🔐</div>
+            <h2>Přístup chráněn heslem</h2>
+            <p>Pro zobrazení obsahu zadejte heslo:</p>
+            <form id="password-form">
+                <input type="password" id="password-input" placeholder="Heslo" autocomplete="off" autofocus>
+                <button type="submit">Vstoupit</button>
+            </form>
+            <p id="password-error" class="password-error"></p>
+        </div>
+    </div>
+
+    <nav class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">AI</div>
+            <span>Právní praxe</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#uvod" class="active">Úvod</a></li>
+            <li><a href="#bezpecnost">Bezpečnost</a></li>
+            <li><a href="#zadani">Dobré zadání</a></li>
+            <li><a href="#kde-pomaha">Kde AI pomáhá</a></li>
+            <li><a href="#iterace">Iterace</a></li>
+            <li><a href="#klauzule">Smluvní klauzule</a></li>
+            <li><a href="#revize">Revize smluv</a></li>
+            <li><a href="#spory">Příprava sporu</a></li>
+            <li><a href="#reserse">Rešerše</a></li>
+            <li><a href="#ucetni-zaverka">Účetní závěrka</a></li>
+            <li><a href="#interni">Interní dokumenty</a></li>
+            <li><a href="#checklist">Checklist</a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <div class="workshop-info">
+                <span class="duration">4 hodiny</span>
+                <span class="participants">~20 účastníků</span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="content">
+        <header class="hero">
+            <div class="hero-content">
+                <span class="badge">Workshop</span>
+                <h1>Generativní AI v právní praxi</h1>
+                <p class="subtitle">Průvodce workshopem pro práci s ChatGPT Enterprise</p>
+                <div class="warning-banner">
+                    <svg class="warning-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+                    </svg>
+                    <span>Během práce s AI nepoužíváme klientská data</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Section 1: Úvod -->
+        <section id="uvod" class="section">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2>Jak tento dokument používat</h2>
+            </div>
+            <div class="section-content">
+                <p class="lead">Tento text má být průvodce. Můžete ho:</p>
+                <ul class="feature-list">
+                    <li>
+                        <span class="feature-icon">📖</span>
+                        <div>
+                            <strong>Používat během workshopu</strong>
+                            <p>jako návod ke cvičením</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="feature-icon">🔄</span>
+                        <div>
+                            <strong>Používat po workshopu</strong>
+                            <p>jako manuál, ke kterému se vrátíte, když si nebudete jistí, „jak se na to AI zeptat"</p>
+                        </div>
+                    </li>
+                </ul>
+
+                <h3>Struktura dokumentu</h3>
+                <div class="structure-grid">
+                    <div class="structure-item">
+                        <div class="structure-icon security">🔒</div>
+                        <h4>Bezpečnost a mlčenlivost</h4>
+                        <p>Co nikdy do AI nedávat</p>
+                    </div>
+                    <div class="structure-item">
+                        <div class="structure-icon prompt">💬</div>
+                        <h4>Jak se ptát</h4>
+                        <p>Z čeho se skládá dobré zadání</p>
+                    </div>
+                    <div class="structure-item">
+                        <div class="structure-icon practice">⚖️</div>
+                        <h4>Praktické kapitoly</h4>
+                        <p>Typické situace právníka</p>
+                    </div>
+                </div>
+
+                <div class="info-box">
+                    <h4>V každé kapitole najdete:</h4>
+                    <ul>
+                        <li>jednoduché vysvětlení</li>
+                        <li>praktické tipy</li>
+                        <li>ukázkové zadání pro AI (šablona, kterou můžete rovnou použít)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Bezpečnost -->
+        <section id="bezpecnost" class="section">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2>Základní bezpečnostní pravidla</h2>
+            </div>
+            <div class="section-content">
+                <p class="lead">První a nejdůležitější část: co do AI nepatří.</p>
+
+                <div class="stop-rule">
+                    <div class="stop-icon">STOP</div>
+                    <div class="stop-content">
+                        <h3>STOP pravidlo</h3>
+                        <p>Pokud si nejste jistí, jestli je něco klientská informace, <strong>do AI to nedávejte</strong>.</p>
+                        <p class="stop-note">Raději méně konkrétního zadání než omylem porušená mlčenlivost.</p>
+                    </div>
+                </div>
+
+                <div class="two-columns">
+                    <div class="column danger">
+                        <h3>❌ Co nikdy nevkládat</h3>
+                        <ul>
+                            <li>jména klientů</li>
+                            <li>konkrétní fakta z živých kauz</li>
+                            <li>unikátní skutkové okolnosti, podle kterých lze případ poznat</li>
+                            <li>interní e-mailovou nebo jinou neveřejnou komunikaci</li>
+                            <li>neveřejné dokumenty, stanoviska, smlouvy, due diligence reporty atd.</li>
+                        </ul>
+                    </div>
+                    <div class="column safe">
+                        <h3>✓ S čím pracovat můžete</h3>
+                        <ul>
+                            <li><strong>Veřejné zdroje:</strong> sbírka listin, veřejně dostupná judikatura, veřejné rozsudky, oficiální dokumenty státních a evropských institucí</li>
+                            <li><strong>Obecné vzory a učební texty:</strong> modelové smlouvy, učebnice, články, judikáty z komentářů</li>
+                            <li><strong>Syntetické scénáře:</strong> příběhy „na klíč", které nejsou o skutečném klientovi</li>
+                            <li><strong>Ručně anonymizované dokumenty</strong> – pozor na „unikátní kombinaci detailů"</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>Jak k výstupu AI přistupovat</h3>
+                <div class="highlight-box">
+                    <p><strong>Výstup AI berte vždy jako návrh, ne hotové právní stanovisko.</strong></p>
+                </div>
+                <ul>
+                    <li>Vždy je nutné přezkoumat logiku a ověřit zdroje.</li>
+                    <li>U judikatury a citací platí: AI někdy „dovymýšlí" spisové značky nebo konkrétní odkazy.</li>
+                </ul>
+
+                <div class="tips-box">
+                    <h4>Proto:</h4>
+                    <ul>
+                        <li>požadujte po AI, aby jasně řekla, co má přímo z vloženého textu a co je obecná znalost</li>
+                        <li>ověřujte citace a spisovky v oficiálních databázích</li>
+                        <li>pokud chcete text použít pro klienta, zadání by mělo výslovně říkat v jakém stylu má být napsán, pro jakou jurisdikci, co nesmí tvrdit</li>
+                    </ul>
+                </div>
+
+                <h3>K čemu je AI objektivně nejlepší</h3>
+                <p>AI je pro právníky nejvzácnější jako <strong>sparring partner</strong>, ne jako „automat na paragrafy":</p>
+                <div class="best-uses">
+                    <span class="use-tag">generuje varianty znění</span>
+                    <span class="use-tag">pomáhá strukturovat text a myšlenky</span>
+                    <span class="use-tag">vytváří checklisty a shrnutí</span>
+                    <span class="use-tag">navrhuje otázky a rizika</span>
+                    <span class="use-tag">umí vytvořit jednoduchou argumentační mapu</span>
+                </div>
+
+                <div class="warning-box">
+                    <h4>⚠️ Nikdy bez kontroly nepřebírejte výstup AI v těchto oblastech:</h4>
+                    <ul>
+                        <li>lhůty a prekluze</li>
+                        <li>sankce a odpovědnost</li>
+                        <li>compliance a regulace</li>
+                        <li>citace konkrétních právních předpisů a judikatury</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Section 3: Dobré zadání -->
+        <section id="zadani" class="section">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2>Jak vypadá dobré zadání pro AI</h2>
+            </div>
+            <div class="section-content">
+                <p class="lead">Často se říká „všechno je o promptu". Je to trochu přehnané, ale pravda je, že dobře položená otázka šetří spoustu času.</p>
+
+                <h3>Šest částí dobrého zadání</h3>
+                <p>Většina kvalitních zadání pro právní práci má těchto šest prvků:</p>
+
+                <div class="prompt-parts">
+                    <div class="prompt-part">
+                        <div class="part-number">1</div>
+                        <div class="part-content">
+                            <h4>Role</h4>
+                            <p>Kdo má AI „být"?</p>
+                            <div class="example">„Jsi advokát specializovaný na M&A."<br>„Jsi soudce Nejvyššího soudu, který vysvětluje právní větu studentům."</div>
+                        </div>
+                    </div>
+                    <div class="prompt-part">
+                        <div class="part-number">2</div>
+                        <div class="part-content">
+                            <h4>Cíl</h4>
+                            <p>Co přesně má vzniknout?</p>
+                            <div class="example">„Napiš shrnutí pro klienta v pěti bodech."<br>„Identifikuj rizika v této klauzuli."</div>
+                        </div>
+                    </div>
+                    <div class="prompt-part">
+                        <div class="part-number">3</div>
+                        <div class="part-content">
+                            <h4>Kontext</h4>
+                            <p>Jurisdikce, typ dokumentu, publikum, omezení.</p>
+                            <div class="example">„České právo, obchodní smlouva, protistrana je dodavatel."</div>
+                        </div>
+                    </div>
+                    <div class="prompt-part">
+                        <div class="part-number">4</div>
+                        <div class="part-content">
+                            <h4>Vstupy</h4>
+                            <p>Texty a fakta, se kterými má AI pracovat – ale bez klientských dat.</p>
+                            <div class="example">Klauzule ze vzorové smlouvy, veřejný rozsudek, výňatek z účetní závěrky.</div>
+                        </div>
+                    </div>
+                    <div class="prompt-part">
+                        <div class="part-number">5</div>
+                        <div class="part-content">
+                            <h4>Formát výstupu</h4>
+                            <p>Jak má být odpověď strukturovaná?</p>
+                            <div class="example">Odrážky, tabulka, krátké memo, checklist, přehled variant znění atd.</div>
+                        </div>
+                    </div>
+                    <div class="prompt-part">
+                        <div class="part-number">6</div>
+                        <div class="part-content">
+                            <h4>Kritéria kvality</h4>
+                            <p>Co chcete mít zkontrolováno, čemu se vyhnout.</p>
+                            <div class="example">„Neuváděj spisové značky, pokud nejsou ve vstupu."<br>„U každého návrhu klauzule napiš jeho hlavní nevýhodu."</div>
+                        </div>
+                    </div>
+                </div>
+
+                <h3>Šablona: AI ti nejdřív navrhne samotné zadání</h3>
+                <p>Když si nejste jistí, jak otázku položit, můžete se AI nejdřív zeptat na navržení zadání.</p>
+                <div class="example-quote">
+                    „Pomoz mi prosím vytvořit dobré zadání pro ChatGPT k této úloze: potřebuji zhodnotit rizika ve vzorové klauzuli NDA podle českého práva a navrhnout dvě úpravy. Vstupní text ti pak pošlu."
+                </div>
+
+                <div class="template-box">
+                    <div class="template-header">
+                        <span class="template-icon">📋</span>
+                        <h4>ŠABLONA: „Pomoz mi vymyslet dobré zadání"</h4>
+                    </div>
+                    <pre class="template-content">Chci, abys mi navrhl(a) nejlepší možné zadání (prompt) pro ChatGPT k této úloze.
+
+ÚLOHA (co potřebuji): {popis úlohy vlastními slovy}
+KONTEXT: {jurisdikce / typ dokumentu / publikum / účel}
+OMEZENÍ: Nepoužívej klientská data. Pracuj jen s obecnými nebo veřejnými informacemi.
+VSTUPY, které mám k dispozici: {např. klauzule ze vzoru / veřejný dokument / syntetický scénář}
+FORMÁT výstupu: {např. odrážky, memo pro klienta, checklist, tabulka, návrhy znění}
+KRITÉRIA kvality: {na co si mám dát pozor – např. neuváděj konkrétní spisové značky}
+
+Výstup:
+1) navrhni finální prompt (připravený k vložení do ChatGPT),
+2) napiš 5 doplňujících otázek, které by zlepšily přesnost,
+3) přidej krátký checklist, jak ověřit správnost výsledku.</pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Kde AI pomáhá -->
+        <section id="kde-pomaha" class="section">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2>Kde AI právníkům pomůže a kde typicky selhává</h2>
+            </div>
+            <div class="section-content">
+                <p class="lead">Tato část je dobrý start: zorientovat se, co má smysl a kde je třeba být velmi opatrný.</p>
+
+                <h3>K čemu je AI užitečná v advokátní kanceláři</h3>
+                <p>Typické úlohy, kde může AI šetřit čas:</p>
+                <div class="use-cases-grid">
+                    <div class="use-case">
+                        <span class="use-icon">📝</span>
+                        <p>návrhy smluvních klauzulí a jejich úpravy</p>
+                    </div>
+                    <div class="use-case">
+                        <span class="use-icon">💡</span>
+                        <p>vysvětlení složitých klauzulí „po lidsku"</p>
+                    </div>
+                    <div class="use-case">
+                        <span class="use-icon">✓</span>
+                        <p>vytváření checklistů pro revizi smluv</p>
+                    </div>
+                    <div class="use-case">
+                        <span class="use-icon">🔄</span>
+                        <p>generování variant znění (konzervativní / vyvážené / pro „naši" stranu)</p>
+                    </div>
+                    <div class="use-case">
+                        <span class="use-icon">🗺️</span>
+                        <p>tvorba argumentační mapy pro spor</p>
+                    </div>
+                    <div class="use-case">
+                        <span class="use-icon">🔍</span>
+                        <p>návrh plánu právní rešerše</p>
+                    </div>
+                    <div class="use-case">
+                        <span class="use-icon">📄</span>
+                        <p>shrnutí veřejného rozhodnutí pro interní potřebu</p>
+                    </div>
+                    <div class="use-case">
+                        <span class="use-icon">📊</span>
+                        <p>základní orientace v účetní závěrce z pohledu právního rizika</p>
+                    </div>
+                    <div class="use-case">
+                        <span class="use-icon">📑</span>
+                        <p>příprava interního mema, prezentace, FAQ či interní směrnice</p>
+                    </div>
+                </div>
+
+                <h3>Typické chyby a rizika</h3>
+                <p>Naopak nejčastější průšvihy:</p>
+                <div class="risks-list">
+                    <div class="risk-item">
+                        <div class="risk-icon">🚨</div>
+                        <div class="risk-content">
+                            <h4>„Halucinované" citace</h4>
+                            <p>Spisové značky nebo paragrafy, které vypadají důvěryhodně, ale neexistují</p>
+                        </div>
+                    </div>
+                    <div class="risk-item">
+                        <div class="risk-icon">🌍</div>
+                        <div class="risk-content">
+                            <h4>Směšování právních režimů</h4>
+                            <p>Např. někdy české právo, někdy USA</p>
+                        </div>
+                    </div>
+                    <div class="risk-item">
+                        <div class="risk-icon">✏️</div>
+                        <div class="risk-content">
+                            <h4>Nevhodný styl</h4>
+                            <p>Který neodpovídá firemní kultuře a běžné kvalitě výstupů</p>
+                        </div>
+                    </div>
+                    <div class="risk-item">
+                        <div class="risk-icon">⚠️</div>
+                        <div class="risk-content">
+                            <h4>Přehnaná jistota</h4>
+                            <p>AI občas odpovídá autoritativně i tam, kde má být opatrná</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Iterace -->
+        <section id="iterace" class="section">
+            <div class="section-header">
+                <span class="section-number">05</span>
+                <h2>Jak z prvního návrhu udělat lepší verzi (iterace)</h2>
+            </div>
+            <div class="section-content">
+                <p class="lead">Častý vzorec práce vypadá takto:</p>
+
+                <div class="iteration-steps">
+                    <div class="iteration-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h4>První pokus</h4>
+                            <p>Zadáte jednoduchou otázku → AI něco vygeneruje (třeba klauzuli).</p>
+                        </div>
+                    </div>
+                    <div class="iteration-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h4>Zpětný pohled</h4>
+                            <p>Vidíte, že je to „na 60–80 %".</p>
+                        </div>
+                    </div>
+                    <div class="iteration-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h4>Druhé kolo</h4>
+                            <p>Zadáte úkol „vylepši zadání" a necháte AI navrhnout lepší prompt.</p>
+                        </div>
+                    </div>
+                    <div class="iteration-step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h4>Výsledná verze</h4>
+                            <p>Použijete vylepšené zadání a dostanete kvalitnější výstup.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="template-box">
+                    <div class="template-header">
+                        <span class="template-icon">📋</span>
+                        <h4>ŠABLONA: „Vylepši mi zadání"</h4>
+                    </div>
+                    <pre class="template-content">Zde je moje aktuální zadání pro ChatGPT:
+{vložené původní zadání}
+
+Uprav ho tak, aby:
+- bylo jasnější (uveď a zpřesni roli, cíl, kontext, výstup),
+- minimalizovalo právní a faktické chyby,
+- obsahovalo kontrolní kroky (co má uživatel ověřit),
+- výslovně respektovalo omezení: nepoužívat klientská data.
+
+Výstup:
+1) vylepšený prompt (připravený k použití),
+2) vysvětlení 5 nejdůležitějších změn,
+3) krátká „rychlá verze" na tři řádky, když spěchám.</pre>
+                </div>
+
+                <div class="template-box">
+                    <div class="template-header">
+                        <span class="template-icon">📋</span>
+                        <h4>ŠABLONA: „Nejdřív se zeptej, pak odpovídej"</h4>
+                    </div>
+                    <pre class="template-content">Než začneš odpovídat, polož mi prosím nejdřív maximálně 5 otázek,
+které jsou nezbytné pro přesnost a bezpečnost odpovědi.
+
+Teprve až odpovím, pokračuj:
+- strukturovaným výstupem ve formátu: {např. memo, checklist, návrhy znění}.
+Pokud něco nelze vědět z poskytnutých informací, řekni to otevřeně a nehádej.</pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Smluvní klauzule -->
+        <section id="klauzule" class="section">
+            <div class="section-header">
+                <span class="section-number">06</span>
+                <h2>AI jako sparing partner pro smluvní klauzule</h2>
+            </div>
+            <div class="section-content">
+                <p class="lead">Velmi praktická oblast: klauzule, varianty, argumenty pro/proti.</p>
+
+                <h3>Vysvětlení klauzule a základní rizika</h3>
+                <p>Když chcete pochopit klauzuli (třeba cizí nebo z cizího vzoru):</p>
+
+                <div class="template-box">
+                    <div class="template-header">
+                        <span class="template-icon">📋</span>
+                        <h4>ŠABLONA: Výklad klauzule</h4>
+                    </div>
+                    <pre class="template-content">Jsi advokát specializovaný na smluvní a korporátní právo.
+Analyzuj následující smluvní klauzuli (jedná se o obecný vzor, bez klientských dat):
+
+TEXT KLAUZULE:
+{vložená klauzule}
+
+Chci:
+- srozumitelný výklad toho, co klauzule dělá a jaký má praktický dopad,
+- 8 typických rizik nebo „červených vlajek", na které si mám dát pozor,
+- návrhy úprav (alespoň 2 varianty),
+- obecné otázky, které bych položil protistraně nebo klientovi, než klauzuli odsouhlasím.</pre>
+                </div>
+
+                <h3>Varianty znění (konzervativní, vyvážené, pro „naši" stranu)</h3>
+
+                <div class="template-box">
+                    <div class="template-header">
+                        <span class="template-icon">📋</span>
+                        <h4>ŠABLONA: Tři varianty jedné klauzule</h4>
+                    </div>
+                    <pre class="template-content">Navrhni prosím tři varianty znění následující klauzule:
+
+TEXT KLAUZULE:
+{vložená klauzule}
+
+Varianty:
+A) konzervativní verze – minimalizuje rizika,
+B) vyvážená verze,
+C) verze, která maximálně chrání naši stranu.
+
+U každé varianty stručně vysvětli:
+- v čem je lepší nebo horší než ostatní,
+- jaké vyjednávací námitky může protistrana vznést.</pre>
+                </div>
+
+                <h3>Pomoc pro vyjednávání</h3>
+
+                <div class="template-box">
+                    <div class="template-header">
+                        <span class="template-icon">📋</span>
+                        <h4>ŠABLONA: Argumenty a kompromisy</h4>
+                    </div>
+                    <pre class="template-content">Pro následující smluvní klauzuli:
+
+{vložená klauzule}
+
+vytvoř:
+- argumenty PRO zachování tohoto znění z našeho pohledu,
+- typické námitky protistrany,
+- tři kompromisní návrhy (co bychom mohli nabídnout / požadovat výměnou),
+- krátký souhrn „talking points" pro vyjednávání (max. 10 vět).</pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Revize smluv -->
+        <section id="revize" class="section">
+            <div class="section-header">
+                <span class="section-number">07</span>
+                <h2>Rychlá revize smlouvy: „červené vlajky" a konzistence</h2>
+            </div>
+            <div class="section-content">
+                <p class="lead">AI je velmi rychlá v odporné, ale užitečné práci: najít díry, rozpory, chybějící definice, špatné odkazy.</p>
+
+                <h3>Checklist revize podle typu smlouvy</h3>
+
+                <div class="template-box">
+                    <div class="template-header">
+                        <span class="template-icon">📋</span>
+                        <h4>ŠABLONA: Seznam, co zkontrolovat</h4>
+                    </div>
+                    <pre class="template-content">Vytvoř checklist revize pro smlouvu tohoto typu:
+{např. nájemní smlouva, NDA, servisní smlouva, SPA (light)}
+
+Jurisdikce: {např. české právo}
+Cíl: rychlá interní kontrola (bez klientských dat).
+
+Checklist rozděl na:
+1) obchodní rizika,
+2) právní rizika,
+3) provozní / implementační rizika,
+4) co často ve smlouvách chybí.</pre>
+                </div>
+
+                <h3>Vytahování povinností a sankcí do přehledné struktury</h3>
+
+                <div class="template-box">
+                    <div class="template-header">
+                        <span class="template-icon">📋</span>
+                        <h4>ŠABLONA: Povinnosti, lhůty, sankce</h4>
+                    </div>
+                    <pre class="template-content">Z následujícího výňatku smlouvy vytáhni:
+
+- povinnosti jednotlivých stran,
+- lhůty,
+- sankce / odpovědnost,
+- podmínky ukončení,
+- netypické nebo rizikové body.
+
+TEXT:
+{výňatek smlouvy bez klientských dat}
+
+Výstup strukturovaně:
+- která strana,
+- povinnost,
+- lhůta,
+- sankce (pokud je),
+- krátká citace nebo shrnutí z textu.
+Nedoplňuj nic, co v textu není.</pre>
+                </div>
+
+                <h3>Kontrola definic, odkazů a číslování</h3>
+
+                <div class="template-box">
+                    <div class="template-header">
+                        <span class="template-icon">📋</span>
+                        <h4>ŠABLONA: Konzistence a rozpory</h4>
+                    </div>
+                    <pre class="template-content">Zkontroluj následující text smlouvy z hlediska:
+
+- konzistence definovaných pojmů,
+- správnosti odkazů na články a přílohy,
+- číslování článků a odstavců,
+- možných rozporů mezi jednotlivými ustanoveními.
+
+TEXT:
+{výňatek smlouvy}
+
+U každého problému napiš:
+- kde se v textu nachází,
+- v čem spočívá problém,
+- návrh opravy nebo otázku, kterou bych měl položit (obecně).</pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Příprava sporu -->
+        <section id="spory" class="section">
+            <div class="section-header">
+                <span class="section-number">08</span>
+                <h2>Příprava na spor: argumentační mapa a strategie</h2>
+            </div>
+            <div class="section-content">
+                <p class="lead">V oblasti sporů se AI hodí jako nástroj pro strukturování: třídí tvrzení, důkazy, protiargumenty, pomáhá odhalit slabiny, navrhuje otázky, které je třeba dořešit.</p>
+
+                <h3>Argumentační mapa</h3>
+
+                <div class="template-box">
+                    <div class="template-header">
+                        <span class="template-icon">📋</span>
+                        <h4>ŠABLONA: Přehled argumentů pro a proti</h4>
+                    </div>
+                    <pre class="template-content">Vytvoř argumentační mapu pro následující (syntetický) spor:
+
+SCÉNÁŘ:
+{stručný popis sporu – ne skutečného klienta}
+
+Výstup:
+- hlavní tvrzení naší strany,
+- podpůrné argumenty,
+- jaké typy důkazů by připadaly v úvahu,
+- hlavní protiargumenty protistrany,
+- slabiny naší pozice,
+- 10 otázek, které by pravděpodobně rozhodly spor (co je třeba doplnit).</pre>
+                </div>
+
+                <h3>Volba strategie</h3>
+
+                <div class="template-box">
+                    <div class="template-header">
+                        <span class="template-icon">📋</span>
+                        <h4>ŠABLONA: Tři strategické varianty</h4>
+                    </div>
+                    <pre class="template-content">Na základě tohoto (syntetického) scénáře:
+
+{popis sporu}
+
+navrhni tři možné přístupy ke sporu:
+- konzervativní,
+- střední,
+- agresivní.
+
+U každé strategie stručně popiš:
+- hlavní přínosy,
+- hlavní rizika,
+- jaké informace bych měl jako první ověřit nebo doplnit.
+
+Pokud v zadání chybí informace, které jsou pro rozhodnutí zásadní,
+výslovně na to upozorni.</pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 9: Rešerše -->
+        <section id="reserse" class="section">
+            <div class="section-header">
+                <span class="section-number">09</span>
+                <h2>Právní rešerše, judikatura a rozsudky (bez halucinací)</h2>
+            </div>
+            <div class="section-content">
+                <p class="lead">AI může pomoci naplánovat rešerši a stručně shrnout rozsudek, ale citace je vždy potřeba ověřit.</p>
+
+                <h3>Plán právní rešerše</h3>
+
+                <div class="template-box">
+                    <div class="template-header">
+                        <span class="template-icon">📋</span>
+                        <h4>ŠABLONA: Jak začít s rešerší</h4>
+                    </div>
+                    <pre class="template-content">Navrhni plán právní rešerše k tématu:
+{téma – např. odpovědnost za vady v obchodních vztazích podle českého práva}
+
+Chci:
+- seznam klíčových pojmů v češtině i angličtině,
+- hlavní okruhy a podtémata,
+- typy zdrojů, které má smysl použít (judikatura, komentáře, metodiky, oficiální dokumenty),
+- návrh postupu, jak dosáhnout ověřitelného výsledku,
+- seznam závěrů, které bych neměl dělat bez toho, abych je ověřil v originálních zdrojích.</pre>
+                </div>
+
+                <h3>Shrnutí veřejného rozhodnutí</h3>
+
+                <div class="template-box">
+                    <div class="template-header">
+                        <span class="template-icon">📋</span>
+                        <h4>ŠABLONA: Stručné shrnutí rozsudku</h4>
+                    </div>
+                    <pre class="template-content">Shrň následující veřejně dostupné rozhodnutí:
+
+TEXT ROZHODNUTÍ:
+{vložený text nebo výňatek}
+
+Výstup:
+- stručný skutkový stav,
+- hlavní právní otázka,
+- závěr soudu,
+- proč je rozhodnutí zajímavé pro praxi (obecně),
+- 5 vět, které by šly použít jako citovatelná shrnutí (pouze z poskytnutého textu),
+- co si musím ověřit v originálu nebo dalších materiálech.</pre>
+                </div>
+
+                <h3>Audit: co je jisté a co ne</h3>
+
+                <div class="template-box">
+                    <div class="template-header">
+                        <span class="template-icon">📋</span>
+                        <h4>ŠABLONA: Kontrola „jistoty" odpovědi</h4>
+                    </div>
+                    <pre class="template-content">U předchozí odpovědi prosím proveď audit:
+
+- které části vycházejí přímo z vloženého textu rozhodnutí,
+- které části jsou obecné právní komentáře nebo odhady,
+- co může být potenciálně chybné nebo zkreslené,
+- jakými kroky bych měl výsledek ověřit (např. konkrétní databáze, oficiální zdroje).
+
+Neuváděj žádné konkrétní spisové značky ani paragrafy, pokud nejsou přímo
+v textu, který jsem ti poskytl.</pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 10: Účetní závěrka -->
+        <section id="ucetni-zaverka" class="section">
+            <div class="section-header">
+                <span class="section-number">10</span>
+                <h2>Účetní závěrka jako zdroj signálů pro právníka</h2>
+            </div>
+            <div class="section-content">
+                <p class="lead">Účetní závěrka je pro právníka často „černá skříňka". AI umí rozbít ji na jednotlivé části, upozornit na červené vlajky, navrhnout dotazy a dokumenty, které má smysl vyžádat.</p>
+
+                <h3>Rozložení účetní závěrky</h3>
+
+                <div class="template-box">
+                    <div class="template-header">
+                        <span class="template-icon">📋</span>
+                        <h4>ŠABLONA: Orientace v závěrce</h4>
+                    </div>
+                    <pre class="template-content">Z následující účetní závěrky (veřejný dokument) vytáhni klíčové části:
+
+- rozvahu,
+- výkaz zisku a ztráty,
+- přílohu,
+- výkaz cash-flow (pokud je k dispozici),
+- nejdůležitější řádky a co laicky znamenají pro právníka,
+- co v dokumentu chybí nebo je nejasné.
+
+TEXT:
+{vložený text nebo extrakt z účetní závěrky}</pre>
+                </div>
+
+                <h3>Varovné signály a možný právní význam</h3>
+
+                <div class="template-box">
+                    <div class="template-header">
+                        <span class="template-icon">📋</span>
+                        <h4>ŠABLONA: Červené vlajky</h4>
+                    </div>
+                    <pre class="template-content">Na základě uvedených výkazů identifikuj:
+
+- možné varovné signály (např. likvidita, zadlužení, záporný vlastní kapitál, splatné závazky),
+- co tyto signály mohou naznačovat pro vymáhání, transakci nebo smluvní riziko,
+- jaké další informace bych měl ověřit mimo účetní závěrku.
+
+Formuluj opatrně, používej výrazy jako „může naznačovat", „může být signálem",
+a neuváděj závěry jako stoprocentní fakta.</pre>
+                </div>
+
+                <h3>„Light" due diligence checklist</h3>
+
+                <div class="template-box">
+                    <div class="template-header">
+                        <span class="template-icon">📋</span>
+                        <h4>ŠABLONA: Co si vyžádat a na co se zeptat</h4>
+                    </div>
+                    <pre class="template-content">Na základě této účetní závěrky vytvoř krátký due diligence checklist:
+
+- jaké další dokumenty bych si měl vyžádat (z pohledu právníka),
+- jaké otázky bych položil (finanční i právní),
+- jaké červené vlajky bych měl eskalovat.
+
+Výstup strukturovaně a u každého bodu označ prioritu (High / Medium / Low).</pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 11: Interní dokumenty -->
+        <section id="interni" class="section">
+            <div class="section-header">
+                <span class="section-number">11</span>
+                <h2>Interní memo, prezentace a know-how kanceláře</h2>
+            </div>
+            <div class="section-content">
+                <p class="lead">AI je užitečná i pro vnitřní komunikaci – mema, prezentace, shrnutí pro partnera, interní FAQ, „promptbook".</p>
+
+                <h3>Interní memo</h3>
+
+                <div class="template-box">
+                    <div class="template-header">
+                        <span class="template-icon">📋</span>
+                        <h4>ŠABLONA: Stručné interní memorandum</h4>
+                    </div>
+                    <pre class="template-content">Napiš interní memorandum k následujícímu tématu:
+{téma – např. využití generativní AI v naší kanceláři bez klientských dat}
+
+Kontext: advokátní kancelář zaměřená na business law.
+Dbáme na to, aby se nepoužívala klientská data.
+
+Struktura:
+1) shrnutí v pěti větách,
+2) kontext a předpoklady,
+3) hlavní rizika a jak je mírnit,
+4) konkrétní doporučení,
+5) co ještě nevíme nebo musíme ověřit.</pre>
+                </div>
+
+                <h3>Osnova interní prezentace</h3>
+
+                <div class="template-box">
+                    <div class="template-header">
+                        <span class="template-icon">📋</span>
+                        <h4>ŠABLONA: Prezentace pro tým</h4>
+                    </div>
+                    <pre class="template-content">Navrhni osnovu prezentace (10–12 slidů) pro interní workshop na téma:
+{téma – např. „Jak bezpečně používat ChatGPT Enterprise v naší kanceláři"}
+
+Publikum: právníci.
+Omezení: žádná klientská data.
+
+U každého slidu:
+- název,
+- 3 hlavní body,
+- návrh dvou jednoduchých živých ukázek, které lze provést s veřejnými daty.</pre>
+                </div>
+
+                <h3>Shrnutí pro partnera na 10 vět</h3>
+
+                <div class="template-box">
+                    <div class="template-header">
+                        <span class="template-icon">📋</span>
+                        <h4>ŠABLONA: „Co potřebuje partner vědět"</h4>
+                    </div>
+                    <pre class="template-content">Přepiš následující obsah do stručného shrnutí pro partnera (maximálně 10 vět).
+Zaměř se na:
+- klíčová rozhodnutí,
+- hlavní rizika,
+- doporučené další kroky.
+
+TEXT:
+{původní delší text}</pre>
+                </div>
+
+                <h3>Interní FAQ a „promptbook"</h3>
+
+                <div class="template-box">
+                    <div class="template-header">
+                        <span class="template-icon">📋</span>
+                        <h4>ŠABLONA: FAQ „Jak používat AI bezpečně"</h4>
+                    </div>
+                    <pre class="template-content">Vytvoř interní FAQ (10–15 otázek a odpovědí) pro používání ChatGPT Enterprise
+v naší advokátní kanceláři.
+
+Zásady:
+- striktně žádná klientská data,
+- konkrétní příklady, co je povoleno / zakázáno,
+- jak kontrolovat kvalitu výstupů,
+- příklady doporučených zadání pro typické situace (smlouvy, spory, rešerše, prezentace).</pre>
+                </div>
+
+                <div class="template-box">
+                    <div class="template-header">
+                        <span class="template-icon">📋</span>
+                        <h4>ŠABLONA: Mini „promptbook"</h4>
+                    </div>
+                    <pre class="template-content">Sestav seznam 12 praktických šablon zadání pro generativní AI
+pro advokátní kancelář zaměřenou na business law.
+
+U každé šablony uveď:
+- název (např. „revize nájemní smlouvy", „shrnutí rozsudku pro klienta"),
+- kdy se hodí použít,
+- jaké vstupy potřebuje (bez klientských dat),
+- jaký výstup má generovat,
+- na co si dát pozor (kontrolní body).
+
+Rozděl šablony do kategorií:
+- smlouvy,
+- spory,
+- rešerše a veřejné zdroje,
+- interní komunikace a prezentace.</pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 12: Checklist -->
+        <section id="checklist" class="section">
+            <div class="section-header">
+                <span class="section-number">12</span>
+                <h2>Krátký checklist kontroly výstupu AI</h2>
+            </div>
+            <div class="section-content">
+                <p class="lead">Na závěr praktický mini checklist – doporučený pro každé použití:</p>
+
+                <div class="final-checklist">
+                    <div class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-content">
+                            <strong>Je jasné, z čeho AI vychází?</strong>
+                            <p>Z textu, který jste vložili, nebo z obecných znalostí?</p>
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-content">
+                            <strong>Neobjevují se ve výstupu vymyšlené citace, spisové značky nebo paragrafy?</strong>
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-content">
+                            <strong>Jsou fakta, interpretace a doporučení jasně oddělené?</strong>
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-content">
+                            <strong>Je ve výstupu napsáno, co je třeba ověřit ručně?</strong>
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-content">
+                            <strong>Odpovídá výstup jurisdikci a typu práva, které řešíte?</strong>
+                            <p>(české právo, EU právo atd.)</p>
+                        </div>
+                    </div>
+                    <div class="checklist-item">
+                        <div class="checkbox"></div>
+                        <div class="checklist-content">
+                            <strong>Je text ve stylu, za který byste se neostýchali před klientem nebo partnerem?</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="final-note">
+                    <p><strong>Pamatujte:</strong> AI je váš pomocník, ne náhrada za právní úsudek. Vždy ověřujte, kontrolujte a přemýšlejte.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>Průvodce workshopem: Generativní AI v právní praxi</p>
+            <p class="footer-note">ChatGPT Enterprise | 4 hodiny | ~20 účastníků</p>
+        </footer>
+    </main>
+
+    <button class="mobile-menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <script>
+        // Password protection
+        (function() {
+            const correctPassword = 'peterka';
+            const overlay = document.getElementById('password-overlay');
+            const form = document.getElementById('password-form');
+            const input = document.getElementById('password-input');
+            const error = document.getElementById('password-error');
+
+            // Check if already authenticated in this session
+            if (sessionStorage.getItem('authenticated') === 'true') {
+                overlay.style.display = 'none';
+            }
+
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                if (input.value === correctPassword) {
+                    sessionStorage.setItem('authenticated', 'true');
+                    overlay.style.display = 'none';
+                } else {
+                    error.textContent = 'Nesprávné heslo. Zkuste to znovu.';
+                    input.value = '';
+                    input.focus();
+                }
+            });
+        })();
+
+        // Smooth scrolling and active link highlighting
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('.nav-links a');
+            const sections = document.querySelectorAll('.section');
+
+            // Smooth scroll
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetSection = document.querySelector(targetId);
+                    targetSection.scrollIntoView({ behavior: 'smooth' });
+
+                    // Close mobile menu if open
+                    document.querySelector('.sidebar').classList.remove('active');
+                });
+            });
+
+            // Active link on scroll
+            window.addEventListener('scroll', function() {
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    if (scrollY >= sectionTop - 100) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === '#' + current) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+
+            // Mobile menu toggle
+            const menuToggle = document.querySelector('.mobile-menu-toggle');
+            const sidebar = document.querySelector('.sidebar');
+
+            menuToggle.addEventListener('click', function() {
+                sidebar.classList.toggle('active');
+                this.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>
