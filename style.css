@@ -665,6 +665,12 @@ body {
     margin-bottom: 14px;
 }
 
+.use-case h4 {
+    font-size: var(--fs-base);
+    margin-bottom: 8px;
+    color: var(--color-primary);
+}
+
 .use-case p {
     font-size: var(--fs-sm);
     color: var(--color-text-light);
@@ -957,96 +963,10 @@ body {
     }
 }
 
-/* Password Protection Overlay */
-.password-overlay {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    z-index: 10000;
-}
-
-.password-modal {
-    background: var(--color-white);
-    padding: 48px 56px;
-    border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-lg);
-    text-align: center;
-    max-width: 420px;
-    width: 90%;
-}
-
-.password-icon {
-    font-size: 3.5rem;
-    margin-bottom: 20px;
-}
-
-.password-modal h2 {
-    font-size: var(--fs-xl);
-    color: var(--color-primary);
-    margin-bottom: 12px;
-}
-
-.password-modal > p {
-    font-size: var(--fs-base);
-    color: var(--color-text-light);
-    margin-bottom: 28px;
-}
-
-#password-form {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-}
-
-#password-input {
-    padding: 16px 20px;
-    font-size: var(--fs-base);
-    border: 2px solid var(--color-border);
-    border-radius: var(--radius-md);
-    outline: none;
-    transition: border-color 0.2s ease;
-    font-family: var(--font-sans);
-}
-
-#password-input:focus {
-    border-color: var(--color-accent);
-}
-
-#password-form button {
-    padding: 16px 24px;
-    font-size: var(--fs-base);
-    font-weight: 600;
-    background: var(--color-primary);
-    color: white;
-    border: none;
-    border-radius: var(--radius-md);
-    cursor: pointer;
-    transition: background-color 0.2s ease;
-    font-family: var(--font-sans);
-}
-
-#password-form button:hover {
-    background: var(--color-primary-light);
-}
-
-.password-error {
-    color: var(--color-danger);
-    font-size: var(--fs-sm);
-    margin-top: 12px;
-    min-height: 1.5em;
-}
-
 /* Print Styles */
 @media print {
     .sidebar,
-    .mobile-menu-toggle,
-    .password-overlay {
+    .mobile-menu-toggle {
         display: none !important;
     }
 
